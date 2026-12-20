@@ -1,0 +1,78 @@
+:root { --ink:#171717; --blue:#0d6efd; }
+* { box-sizing:border-box; }
+html, body { min-height:100%; }
+body {
+    margin:0;
+    color:var(--ink);
+    font-family:Arial, Helvetica, sans-serif;
+    background:
+      linear-gradient(rgba(20,17,16,.53), rgba(20,17,16,.53)),
+      url('/images/study-desk-bg.svg') center center / cover fixed no-repeat;
+}
+.app-nav { min-height:62px; background:rgba(255,255,255,.94); box-shadow:0 2px 12px rgba(0,0,0,.08); }
+.navbar-brand { font-size:20px; font-weight:500; margin-right:24px; }
+.nav-link { color:#303030; }
+.page-shell { min-height:calc(100vh - 62px); display:flex; align-items:center; justify-content:center; padding:18px 24px 42px; }
+.glass-panel {
+    width:min(1050px, 100%);
+    background:rgba(255,255,255,.88);
+    border:1px solid rgba(255,255,255,.6);
+    border-radius:13px;
+    box-shadow:0 10px 36px rgba(0,0,0,.18);
+    backdrop-filter:blur(2px);
+}
+.home-panel { min-height:590px; display:flex; align-items:center; justify-content:center; padding:56px 9%; }
+.home-content { max-width:760px; width:100%; text-align:center; }
+.home-content h1 { font-size:clamp(2rem,4vw,3.1rem); font-weight:700; color:#080808; margin-bottom:12px; }
+.home-content .lead { color:#666; font-size:16px; line-height:1.6; margin:0 auto 18px; }
+.btn-gradient { background:linear-gradient(110deg,#087cff,#7415ef); border:0; padding:9px 17px; font-weight:500; }
+.features { margin:36px auto 0; max-width:760px; font-size:14px; line-height:1.5; }
+.features p { margin:0 0 16px; }
+.tasks-panel { width:min(1050px,100%); padding:25px 24px 24px; }
+.tasks-panel h2,.form-panel h2 { font-size:26px; font-weight:600; }
+.filter-bar { display:flex; align-items:center; flex-wrap:wrap; gap:8px; }
+.date-filter { width:134px; }
+.page-size-select { width:78px; }
+.task-table { background:rgba(255,255,255,.9); font-size:14px; }
+.task-table th { font-weight:700; white-space:nowrap; background:rgba(255,255,255,.95); }
+.task-table td { background:rgba(255,255,255,.82); }
+.task-title { min-width:120px; }
+.deadline-cell { min-width:185px; font-weight:500; transition:background-color .2s ease; }
+.deadline-cell small { display:block; margin-top:3px; font-size:12px; }
+.deadline-overdue { background:#f5d6da !important; color:#8b3944; }
+.deadline-urgent { background:#ffe0e2 !important; color:#9a2736; }
+.deadline-soon { background:#fff0d4 !important; color:#895d13; }
+.deadline-normal { background:#e5f3e8 !important; color:#28643a; }
+.actions-cell { min-width:150px; white-space:nowrap; }
+.actions-cell .btn { margin-right:4px; }
+.form-panel { max-width:760px; padding:30px; }
+@media(max-width:700px) {
+    .page-shell { padding:16px 10px 28px; align-items:flex-start; }
+    .home-panel { min-height:calc(100vh - 110px); padding:34px 20px; }
+    .desktop-break { display:none; }
+    .tasks-panel { padding:18px 12px; }
+    .features { font-size:13px; }
+}
+
+
+/* SB Admin-inspired custom 404 page based on the supplied 404.html. */
+html, body { min-height: 100%; }
+.error-page {
+    min-height: 100vh;
+    margin: 0;
+    color: #212529;
+    background: #f8f9fa;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#layoutError { display: flex; flex-direction: column; min-height: 100vh; }
+#layoutError_content { flex: 1 0 auto; display: flex; align-items: center; padding: 48px 0; }
+#layoutError_content main { width: 100%; }
+.error-content { padding: 28px 16px 42px; }
+.img-error { display: block; width: min(100%, 390px); height: 210px; object-fit: contain; margin: 0 auto 18px; }
+.error-code { color: #343a40; font-size: clamp(3.5rem, 10vw, 6rem); font-weight: 800; line-height: .95; letter-spacing: -5px; margin: 0 0 14px; }
+.error-message { color: #6c757d; font-size: 1.15rem; margin-bottom: 22px; }
+.error-home-link { display: inline-flex; align-items: center; gap: 5px; color: #6c63ff; font-weight: 600; text-decoration: none; transition: color .2s ease, transform .2s ease; }
+.error-home-link:hover { color: #5148df; transform: translateX(-4px); }
+.error-footer { flex-shrink: 0; padding: 22px 0; background: #e9ecef; color: #6c757d; }
+.error-footer a { color: #6c757d; text-decoration: none; transition: color .2s ease; }
+.error-footer a:hover { color: #343a40; }

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000">
+<defs>
+ <linearGradient id="desk" x2="1" y2="1"><stop stop-color="#d9c7b5"/><stop offset=".55" stop-color="#b79c84"/><stop offset="1" stop-color="#8d725f"/></linearGradient>
+ <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fffdf8"/><stop offset="1" stop-color="#e9e2d8"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1600" height="1000" fill="url(#desk)"/>
+<path d="M0 90 Q400 20 800 95 T1600 70" fill="none" stroke="#ead9c8" stroke-width="35" opacity=".18"/>
+<g transform="rotate(-3 800 450)">
+ <rect x="260" y="70" width="1060" height="760" rx="10" fill="#4b3c32" opacity=".22" filter="url(#shadow)"/>
+ <rect x="275" y="45" width="1040" height="760" rx="8" fill="url(#paper)"/>
+ <g fill="none" stroke="#c9c1b7" opacity=".5" stroke-width="2">
+  <path d="M360 180 H1210 M360 245 H1190 M360 310 H1220 M360 375 H1150 M360 440 H1200 M360 505 H1180"/>
+  <path d="M410 125 q90 -45 160 0 t160 0 M800 135 q80 -45 150 0 t170 0"/>
+ </g>
+ <g fill="#b7aa9b" opacity=".5" font-family="cursive" font-size="34" font-style="italic">
+  <text x="380" y="220">beautiful ideas</text><text x="900" y="215">planning</text>
+  <text x="570" y="350">design</text><text x="390" y="485">daily goals</text>
+ </g>
+</g>
+<g transform="translate(80 620) rotate(-12)">
+ <rect x="0" y="0" width="520" height="17" rx="8" fill="#d6b18a"/><path d="M520 0 L570 8.5 520 17" fill="#b68c67"/>
+ <rect x="0" y="0" width="70" height="17" rx="7" fill="#e9d4bd"/>
+ <rect x="35" y="0" width="10" height="17" fill="#a77d58"/>
+</g>
+<g transform="translate(130 760) rotate(-8)">
+ <rect width="570" height="13" rx="6" fill="#c79b70"/><path d="M570 0 L610 6.5 570 13" fill="#806044"/>
+</g>
+<g transform="translate(930 720) rotate(9)" fill="none" stroke="#8a674b" stroke-width="12" opacity=".95">
+ <circle cx="180" cy="95" r="105"/><circle cx="425" cy="95" r="105"/>
+ <path d="M285 95 Q302 65 320 95 M75 70 L0 30 M530 70 L610 25"/>
+ <path d="M285 95 L320 95" stroke-width="9"/>
+</g>
+<g opacity=".15" fill="#fff"><circle cx="1400" cy="180" r="240"/><circle cx="90" cy="100" r="180"/></g>
+</svg>

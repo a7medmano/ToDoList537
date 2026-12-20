@@ -1,0 +1,17 @@
+@model TaskItem
+@{
+    ViewData["Title"] = "Add New Task";
+}
+<section class="glass-panel form-panel">
+    <h2>Add New Task</h2>
+    <form asp-action="Create" method="post" enctype="multipart/form-data">
+        @Html.AntiForgeryToken()
+        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+        <div class="mb-3"><label asp-for="Title" class="form-label"></label><input asp-for="Title" class="form-control" /><span asp-validation-for="Title" class="text-danger"></span></div>
+        <div class="mb-3"><label asp-for="Description" class="form-label"></label><textarea asp-for="Description" class="form-control" rows="3"></textarea><span asp-validation-for="Description" class="text-danger"></span></div>
+        <div class="mb-3"><label asp-for="Deadline" class="form-label"></label><input asp-for="Deadline" type="datetime-local" class="form-control" value="@Model.Deadline.ToString("yyyy-MM-ddTHH:mm")" /><span asp-validation-for="Deadline" class="text-danger"></span></div>
+        <div class="mb-4"><label for="upload" class="form-label">Attach File (optional)</label><input type="file" name="upload" id="upload" class="form-control" accept="*/*" /><div class="form-text">Any file type is allowed, including images, documents, audio, video and archives. Maximum 25 MB.</div><span class="text-danger">@Html.ValidationMessage("upload")</span></div>
+        <button class="btn btn-primary" type="submit">Save Task</button>
+        <a asp-action="Index" class="btn btn-outline-secondary">Cancel</a>
+    </form>
+</section>
